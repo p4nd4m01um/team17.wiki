@@ -5,6 +5,7 @@ PROBLEM:
 	So we thought of a device which would prevent people from falling down and breaking their hips.
 SOLUTION:
 	Ant-icing device is an automatic RPi based system which distributes brine water on the footpaths, thereby lowering the freezing temperature of water and also causing ice which has already formed to melt. The brine water referred here is 25% salt and 75% water.
+
 HARDWARE:
 	Seeed AM2302/DHT22 digital temperature & RH sensor
 
@@ -44,7 +45,7 @@ If POP is higher than the critical value we set, then the motor pump is made run
 The motor control is enabled through a transistor (TIP 121) switch and a freewheeling diode combination (1N4004). It has to be noted that the motor has its own power supply.
 The PIR sensor is used to sense motion around the device. In the event that detects movement, the operation of the device is interrupted. This is done as nobody wants to get hosed down by salt water and have their day ruined.
 
-	SOFTWARE:
+SOFTWARE:
 
 The sensor codes are implemented onto the Raspberry Pi using a combination of C and C++.
 The sampling rate of RH & T sensor is about 0.33 Hz (3 seconds). The PIR sensor has a sampling rate of 0.5 Hz (2 seconds).
