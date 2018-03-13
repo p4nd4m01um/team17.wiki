@@ -38,7 +38,8 @@ S/N no.: 702 6882
 
 
 WORKING: 
-	HARDWARE:
+	
+HARDWARE:
 	The AM2302 sensor detects the ambient Temperature and Relative Humidity. These variables are then used with the equation illustrated below:
 
 RHthreshold= 9.5e^(((-17.27T)/(T+238.3)) ) (10.5-T)%
