@@ -59,8 +59,7 @@ The sampling rate of RH & T sensor is about 0.33 Hz (3 seconds). The PIR sensor 
 Granting, this is just a design choice which can be changed in later versions should such needs arise.
 
 The data collected from the sensors are written onto a database written using the open source database management system, MySQL.
- 	
-A web-server is used to display the temperature and humidity. 
+ A web-server is used to display the temperature and humidity. 
 	
 The web-server is written in PHP using jQuery Ajax which is short for asynchronous JavaScript and XML. It reads data from the database every second (which doubles up as the refresh rate of the website).
  
