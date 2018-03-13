@@ -8,7 +8,8 @@ SOLUTION:
 	Ant-icing device is an automatic RPi based system which distributes brine water on the footpaths, thereby lowering the freezing temperature of water and also causing ice which has already formed to melt. The brine water referred here is 25% salt and 75% water.
 
 HARDWARE:
-	Seeed AM2302/DHT22 digital temperature & RH sensor
+	
+Seeed AM2302/DHT22 digital temperature & RH sensor
 
 Measures ambient temperature and relative humidity (RH)
 AM2302 is a high accuracy wired counterpart of the DHT22 sensor.
