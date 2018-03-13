@@ -32,6 +32,8 @@ Pump capacity: 2.8l/minute.
 Rating: 6W, 12V, 1A
 S/N no.: 702 6882
 
+The datasheets for all components can be found online for more information.
+
 
 
 
