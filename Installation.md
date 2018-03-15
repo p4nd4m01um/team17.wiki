@@ -77,3 +77,6 @@
     `Exec=/var/www/html/ ./main`
                  
 * Finally, after reboot your pi, you can open your web browser to see the interface.
+
+***
+
