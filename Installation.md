@@ -46,7 +46,7 @@
 
 ***
 
-* creating a database for raspberry pi 
+* Creating a database for raspberry pi 
                  
     `mysql>create database sensor; `
 
