@@ -58,12 +58,12 @@
 
 ***
 
-* Now you can copy /Code/html folder to the default localhost directory as /var/www/html.
+* Now you can copy **/Code/html** folder to the default localhost directory as **/var/www/html.**
 
 
 *  Creating a boot script for launch the system once the pi opened.
 
-* For example, creating a file named as boot.desktop under the directionary: .config/autostart/
+* For example, creating a file named as boot.desktop under the directionary: **.config/autostart/**
 * The content of the file as follows:
                  
     `[Desktop Entry]`
