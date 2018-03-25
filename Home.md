@@ -11,6 +11,8 @@ Contributors:
 Our schematic was shown and here you can also see the top/bottom layer for fabrication.  
   
 ## Code and GUI  
+  
+## [installation of relative apps](https://github.com/p4nd4m01um/team17/wiki/Installation)
 
 
   
