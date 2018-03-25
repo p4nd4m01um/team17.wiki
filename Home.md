@@ -8,6 +8,7 @@ Contributors:
 3. Hao "Ken" Ding. https://github.com/kenzo0619   
   
 ## [Project description](https://github.com/p4nd4m01um/team17/wiki/project-description)  
+The purpose of our project and the methodology of solving the practical problems are shown in this Link. 
   
 ## [PCB Design](https://github.com/p4nd4m01um/team17/wiki/PCB-design)    
 Our schematic was shown and here you can also see the top/bottom layer for fabrication.  
