@@ -7,6 +7,10 @@ Contributors:
 2. Jinyu Cao. https://github.com/Cao-Jinyu 
 3. Hao "Ken" Ding. https://github.com/kenzo0619   
   
-## PCB Design
+## PCB Design  
+Our schematic was shown and here you can also see the top/bottom layer for fabrication.  
+  
+## Code and GUI  
+
 
   
