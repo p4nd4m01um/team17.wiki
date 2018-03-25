@@ -5,4 +5,4 @@ We are a team of three devoted to completing the project to help humans reduce t
 Contributors:
 1. Revanth Kailashnath. https://github.com/p4nd4m01um 
 2. Jinyu Cao. https://github.com/Cao-Jinyu 
-3. Ken Ding. https://github.com/kenzo0619   
+3. Hao "Ken" Ding. https://github.com/kenzo0619   
