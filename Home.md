@@ -7,6 +7,8 @@ Contributors:
 2. Jinyu Cao. https://github.com/Cao-Jinyu 
 3. Hao "Ken" Ding. https://github.com/kenzo0619   
   
+## [Project description](https://github.com/p4nd4m01um/team17/wiki/project-description)  
+  
 ## [PCB Design](https://github.com/p4nd4m01um/team17/wiki/PCB-design)    
 Our schematic was shown and here you can also see the top/bottom layer for fabrication.  
   
