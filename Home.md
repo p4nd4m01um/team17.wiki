@@ -1,4 +1,4 @@
-Welcome to the team17 wiki!
+# Welcome to the Anti-icing system wiki!
 
 We are a team of three devoted to completing the project to help humans reduce their efforts in facing the challenges of life. Cuz lets face it (pun intended!), as humans, we got bigger things to worry about :)
 
@@ -6,3 +6,7 @@ Contributors:
 1. Revanth Kailashnath. https://github.com/p4nd4m01um 
 2. Jinyu Cao. https://github.com/Cao-Jinyu 
 3. Hao "Ken" Ding. https://github.com/kenzo0619   
+  
+## PCB Design
+
+  
