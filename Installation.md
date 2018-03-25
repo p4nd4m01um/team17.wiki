@@ -74,8 +74,8 @@
 
     `NoDisplay=true`
 
-    `Exec=/var/www/html/ ./main`
-                 
+    `Exec= xxx/xxx/xx ./main`
+* The "xxx/xxx/xx " is the directory of your main file.              
 * Finally, after reboot your pi, you can open your web browser to see the interface.
 
 ***
