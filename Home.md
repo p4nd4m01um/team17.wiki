@@ -15,7 +15,8 @@ Our schematic was shown and here you can also see the top/bottom layer for fabri
   
 ## Code and GUI  
   
-## [installation of relative apps](https://github.com/p4nd4m01um/team17/wiki/Installation)
+## [installation of relative apps](https://github.com/p4nd4m01um/team17/wiki/Installation)  
+We used the MySQL in our Raspberry Pi. Please follow the link to instal some relative apps.
 
 
   
