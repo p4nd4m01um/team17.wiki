@@ -7,7 +7,7 @@ Here is the schematic. First 16 pins are enough for our project, so we only used
 ![](![schematic](https://user-images.githubusercontent.com/36344537/37880885-310873ca-3087-11e8-84c6-15ba9455b8b8.PNG))  
   
 The PCB layout is shown in the next figure.  
-![](![pcb](https://user-images.githubusercontent.com/36344537/37880908-9b5f44f6-3087-11e8-869c-8657f59bd71b.PNG))  
+![pcb](https://user-images.githubusercontent.com/36344537/37880944-28f1b9fc-3088-11e8-9be4-5f28196062a3.PNG)    
     
 Here is the PCB itself. This one is the top layer.  
 ![top](https://user-images.githubusercontent.com/36344537/37880939-169d2dae-3088-11e8-85fe-1d7ba5eeb4ea.PNG)    
