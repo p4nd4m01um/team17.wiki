@@ -10,7 +10,7 @@ The PCB layout is shown in the next figure.
 ![](![pcb](https://user-images.githubusercontent.com/36344537/37880908-9b5f44f6-3087-11e8-869c-8657f59bd71b.PNG))  
     
 Here is the PCB itself. This one is the top layer.  
-![](![top](https://user-images.githubusercontent.com/36344537/37880892-504c6dfe-3087-11e8-90c1-5992c357dcd8.PNG))  
+![top](https://user-images.githubusercontent.com/36344537/37880939-169d2dae-3088-11e8-85fe-1d7ba5eeb4ea.PNG)    
   
 Here is the bottom layer.  
 ![bottom](https://user-images.githubusercontent.com/36344537/37880898-62164690-3087-11e8-8952-d5f64587c089.PNG)  
