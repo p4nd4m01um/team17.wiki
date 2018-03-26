@@ -4,7 +4,7 @@
 
 * As can be seen that temperature and humidity sensor and IR sensor work together properly, if a motion was detected by the IR sensor, the LED light would turn on, otherwise turn off. We also tested the temperature and humidity sensor by breathing with the sensor, this is why there is 99% humidity in the picture.
 
-* The number starts with a minus symbol was the value of snow probability which measures the snow conditions.
+* The number starts with a minus symbol was the value of snow probability which measures the snow conditions. If the value is over the threshould, it will turn the LED light.
 <br />
 <p align="center">
 <img src="https://github.com/p4nd4m01um/team17/blob/master/ScreenShot/main.png" width="800px" height="500px"/>  
