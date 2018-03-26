@@ -5,8 +5,8 @@ The original file of the [PCB](https://github.com/p4nd4m01um/team17/blob/master/
 
 ### Here is the schematic. First 16 pins are enough for our project, so we only used a header with 16 Pins.   
 J2 is for PIR sensor  
-J3 is for humidity&temperature sensor 
-J4 is for GPIO 
+J3 is for humidity&temperature sensor   
+J4 is for GPIO   
 LED is for the motor test. This signal is used to control motor.    
 ![schematic](https://user-images.githubusercontent.com/36344537/37880949-3c581554-3088-11e8-8528-f63d64c2fe0b.PNG)  
   
