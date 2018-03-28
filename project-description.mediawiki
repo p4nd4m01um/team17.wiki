@@ -17,7 +17,7 @@ Measures ambient temperature and relative humidity (RH)
 AM2302 is a high accuracy wired counterpart of the DHT22 sensor.
 It can work in extreme environmental conditions. 
 It has amazing accuracy. RH ±2%. Temperature ± 0.5⁰C.
-It utilizes as 42-bit data stream = 16-bit RH data+ 16 data temperature data + 8-bit checksum data.
+It utilizes as 40-bit data stream = 16-bit RH data+ 16 data temperature data + 8-bit checksum data.
 
  HC-SR501 passive infrared (PIR) sensor
 
