@@ -7,7 +7,8 @@ The original file of the [PCB](https://github.com/p4nd4m01um/team17/blob/master/
 J2 is for PIR sensor  
 J3 is for humidity&temperature sensor   
 J4 is for GPIO   
-LED is for the motor test. This signal is used to control motor.    
+D1 LED is for the motor test. This signal is used to control motor.  
+D2 LED is for observation. It will show if the circuit is working.    
 ![sensor circuit](https://user-images.githubusercontent.com/36344537/38472461-7448a17c-3b78-11e8-851d-66f798775ef5.PNG)    
   
 ### The PCB layout is shown in the next figure.  
