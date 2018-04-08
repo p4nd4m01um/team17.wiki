@@ -24,7 +24,13 @@ D2 LED is for observation. It will show if the circuit is working.
 ---    
 ### Schematic and PCB for motor drive  
   
-### Here is the Schematic of Motor driver circuit.  
+### Here is the Schematic of Motor driver circuit. 
+J1 is for Power source.  
+J2 is for Motor.  
+J3 is for Control signal that comes from the GPIO.  
+J4 is for switch.  
+Q1 is to control the motor.  
+D2 LED is to check if the circuit works properly.  
 ![motor circuit](https://user-images.githubusercontent.com/36344537/38472465-749a0a44-3b78-11e8-8c09-b766f2a3f90a.PNG)  
 
 ### The PCB layout is shown in the next figure.  
