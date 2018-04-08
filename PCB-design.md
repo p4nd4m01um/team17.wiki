@@ -1,9 +1,9 @@
-## PCB Design  
+## Schematic and PCB for Sensors   
 We selected Orcad capture and PCB editor to draw the PCB.  
 The original file of the [schematic](https://github.com/p4nd4m01um/team17/blob/master/PCB/sensors.opj)  
 The original file of the [PCB](https://github.com/p4nd4m01um/team17/blob/master/PCB/version2.brd)  
 
-### Here is the schematic. First 16 pins are enough for our project, so we only used a header with 16 Pins.   
+### Here is the schematic of sensors circuit. 16 pins are enough for our project, so we only used a header with 16 Pins.   
 J2 is for PIR sensor  
 J3 is for humidity&temperature sensor   
 J4 is for GPIO  
@@ -19,6 +19,22 @@ D2 LED is for observation. It will show if the circuit is working.
 ![sensor pcb top](https://user-images.githubusercontent.com/36344537/38472463-7473922e-3b78-11e8-8959-69dac39f5cdf.PNG)      
   
 ### Here is the bottom layer.  
-![sensor pcb](https://user-images.githubusercontent.com/36344537/38472464-748677f4-3b78-11e8-9f26-37ec2a2fd449.PNG)    
+![sensor pcb](https://user-images.githubusercontent.com/36344537/38472464-748677f4-3b78-11e8-9f26-37ec2a2fd449.PNG)   
+  
+---    
+### Schematic and PCB for motor drive  
+  
+### Here is the Schematic of Motor driver circuit.  
+![motor circuit](https://user-images.githubusercontent.com/36344537/38472465-749a0a44-3b78-11e8-8c09-b766f2a3f90a.PNG)  
+
+### The PCB layout is shown in the next figure.  
+![motor pcb layout](https://user-images.githubusercontent.com/36344537/38472459-7418ab3e-3b78-11e8-97a2-b0927f66296b.PNG)  
+  
+
+### Here is the pdf file for fabrication. This one is the top layer.  
+![motor pcb top](https://user-images.githubusercontent.com/36344537/38472460-74348f02-3b78-11e8-9701-f4ff382bdd15.PNG)  
+  
+### This one is the bottom layer.  
+![motor pcb bottom](https://user-images.githubusercontent.com/36344537/38472466-74adcb7e-3b78-11e8-8929-ffdb804320a3.PNG)  
   
 
