@@ -8,15 +8,15 @@ J2 is for PIR sensor
 J3 is for humidity&temperature sensor   
 J4 is for GPIO   
 LED is for the motor test. This signal is used to control motor.    
-![schematic](https://user-images.githubusercontent.com/36344537/37880949-3c581554-3088-11e8-8528-f63d64c2fe0b.PNG)  
+![sensor circuit](https://user-images.githubusercontent.com/36344537/38472461-7448a17c-3b78-11e8-851d-66f798775ef5.PNG)    
   
 ### The PCB layout is shown in the next figure.  
-![pcb](https://user-images.githubusercontent.com/36344537/37880944-28f1b9fc-3088-11e8-9be4-5f28196062a3.PNG)    
+![sensor pcb layout](https://user-images.githubusercontent.com/36344537/38472462-745e8ad2-3b78-11e8-8bfe-a8e9627cfb0d.PNG)     
     
-### Here is the PCB itself. This one is the top layer.  
-![top](https://user-images.githubusercontent.com/36344537/37880939-169d2dae-3088-11e8-85fe-1d7ba5eeb4ea.PNG)    
+### Here is the pdf file for fabrication. This one is the top layer.  
+![sensor pcb top](https://user-images.githubusercontent.com/36344537/38472463-7473922e-3b78-11e8-8959-69dac39f5cdf.PNG)      
   
 ### Here is the bottom layer.  
-![bottom](https://user-images.githubusercontent.com/36344537/37880898-62164690-3087-11e8-8952-d5f64587c089.PNG)  
+![sensor pcb](https://user-images.githubusercontent.com/36344537/38472464-748677f4-3b78-11e8-9f26-37ec2a2fd449.PNG)    
   
 
