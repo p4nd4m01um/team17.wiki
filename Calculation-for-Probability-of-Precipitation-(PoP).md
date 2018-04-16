@@ -5,7 +5,7 @@ References:
 
     * Häggmark, L., Ivarsson, K-I.: 1997, ’MESAN Mesoskalig analys’, SMHI RMK Nr. 75, 21-28.
 
-    * Nir Shaviv. http://www.sciencebits.com/SnowAboveFreezing
+    * Nir Shaviv.Snow at above freezing temperatures.: 2018. http://www.sciencebits.com/SnowAboveFreezing
 
 Equation to calculate PoP:
 
