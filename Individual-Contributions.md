@@ -1,0 +1,18 @@
+## Contributes and Progress
+- [X] Sensor & Pump selection (Cao Jinyu & Revanth Kailashnath)  
+- [X] LICENSE (Revanth Kailashnath)  
+- [x] Code of Temperature & Humidity sensor (Hao Ding)  
+- [x] Code of IR sensor (Hao Ding)  
+- [X] Code of Snow calculation (Hao Ding)
+- [X] Code of MySql connection (Hao Ding)
+- [X] Building MySql database (Hao Ding)
+- [X] Building Web server (Hao Ding)
+- [X] Php code for data connection (Hao Ding)
+- [X] User interface design (Hao Ding)
+- [X] Applying domain name for public accessible (Hao Ding)
+- [X] WIKI ((Revanth Kailashnath, Jinyu Cao and Hao Ding)
+- [X] Pump implementation
+- [X] Circuit design (Cao Jinyu & Revanth Kailashnath )
+- [X] PCB design (Jinyu Cao & Revanth Kailashnath)  
+- [X] PCB fabrication  
+- [X] Unit test （Jinyu Cao)
