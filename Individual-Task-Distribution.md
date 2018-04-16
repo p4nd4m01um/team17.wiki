@@ -10,9 +10,11 @@
 - [X] Php code for data connection (Hao Ding)
 - [X] User interface design (Hao Ding)
 - [X] Applying domain name for public accessible (Hao Ding)
-- [X] WIKI ((Revanth Kailashnath, Jinyu Cao and Hao Ding)
+- [X] WIKI (Revanth Kailashnath, Jinyu Cao and Hao Ding)
 - [X] Pump implementation
 - [X] Circuit design (Cao Jinyu & Revanth Kailashnath )
 - [X] PCB design (Jinyu Cao & Revanth Kailashnath)  
 - [X] PCB fabrication  
 - [X] Unit test （Jinyu Cao)
+- [X] Make and upload a YouTube video (Revanth Kailashnath, Jinyu Cao and Hao Ding)
+- [X] Release and publish articles on Hackaday, Hackster, reddit/r/diy, instructables (Revanth Kailashnath)
