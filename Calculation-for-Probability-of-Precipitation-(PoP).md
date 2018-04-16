@@ -7,7 +7,7 @@ Equation to calculate PoP:
 </p>
 
 
-Thus, practically it is impossible for precipitation to occur above 10.5 Celsius and it will definitely form precipitation below 0 Celsius
+Thus, practically it is impossible for precipitation to occur above 10.5⁰C and it will definitely form precipitation below 0⁰C
 
 ## References: 
     
