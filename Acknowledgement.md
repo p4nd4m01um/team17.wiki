@@ -1,0 +1,3 @@
+We would like to extend our gratitude to our course convener Dr. Bernd Porr for all the useful links and concepts provided; helping us to successfully bring this project to fruition. We would also like to extend our thanks to Tom for guiding us with the PCB soldering and for providing us with the required tools and equipment required. A huge shout out to the guys at the 7th floor electronics lab on the Rankine building who've assisted us in the PCB fabrication and procuring all the components for the project. Special thanks for Chris Hardy, Shona Ballantyne, Sama and Jarez :)
+
+Cheers!    
