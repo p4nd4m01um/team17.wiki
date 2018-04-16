@@ -30,3 +30,23 @@
 
 ***
 
+## Implementation Test
+
+1. _Power turn off_
+
+* When the main power turns off, most of functions in the system turns off except temperature humidity sensor and database functions such as storing data into database.
+
+<br />
+<p align="center">
+<img src="https://github.com/p4nd4m01um/team17/blob/master/ScreenShot/powerOff.png" width="800px" height="500px"/>  
+</p>
+
+
+2. _Power turn on_
+
+* When the main power turns on, the system starts working properly. If the PIR sensor detected a motion(mainly caused by the pedestrian), it will stop for 5 seconds to let the pedestrian pass through. If the calculator yields a icing value that meets the threshould, it will trigger the motor to work. Working 10 seconds here just for the test.
+
+<br />
+<p align="center">
+<img src="https://github.com/p4nd4m01um/team17/blob/master/ScreenShot/powerOn.png" width="800px" height="500px"/>  
+</p>
