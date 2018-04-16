@@ -11,7 +11,7 @@ Contributors:
 The purpose of our project and the methodology of solving the practical problems are shown in this Link. 
   
 ## [PCB Design](https://github.com/p4nd4m01um/team17/wiki/PCB-design)    
-Our schematic was shown and here you can also see the top/bottom layer for fabrication.  
+Our schematics were shown and here you can also see the top/bottom layers meant for the PCB fabrication.  
   
 ## Code and GUI  
   
