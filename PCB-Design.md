@@ -4,11 +4,7 @@ We selected Orcad capture and PCB editor to draw the PCB.
 ## Sensors Circuit:   
 The original file of the [schematic](https://github.com/p4nd4m01um/team17/blob/master/PCB/Sensor%20circuit.zip).  Please open this file by Orcad Capture.  
 The original file of the [PCB](https://github.com/p4nd4m01um/team17/blob/master/PCB/Circuit%20for%20sensors.brd). Please open this file by PCB Editor. 
-  
-## Motor Control Circuit:  
-The original file of the [schematic](https://github.com/p4nd4m01um/team17/blob/master/PCB/Motor%20control%20circuit.zip).  Please open this file by Orcad Capture.  
-The original file of the [PCB](https://github.com/p4nd4m01um/team17/blob/master/PCB/Motot%20control.brd). Please open this file by PCB Editor. 
-
+   
 **Here is the schematic of sensors circuit. 16 pins are enough for our project, so we only used a header with 16 Pins.**
 
 J2 is for PIR sensor  
@@ -38,7 +34,11 @@ D2 LED is for observation. It will show if the circuit is working.
 <p align="center">
 <img src="https://github.com/p4nd4m01um/team17/blob/master/ScreenShot/pcbBottomLayer.PNG" width="450px" height="400px"/> 
 </p>  
-
+  
+---  
+## Motor Control Circuit:  
+The original file of the [schematic](https://github.com/p4nd4m01um/team17/blob/master/PCB/Motor%20control%20circuit.zip).  Please open this file by Orcad Capture.  
+The original file of the [PCB](https://github.com/p4nd4m01um/team17/blob/master/PCB/Motot%20control.brd). Please open this file by PCB Editor. 
 
 ## Schematic and PCB for Motor Drive
 
