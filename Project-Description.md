@@ -52,7 +52,7 @@ The PIR sensor is used to sense motion around the device. In the event that dete
 
 ## Software:
 
-The sensor codes are implemented onto the Raspberry Pi using a combination of** C and C++.**
+The sensor codes are implemented onto the Raspberry Pi using a combination of **C and C++.**
 
 The sampling rate of RH & T sensor is about 0.33 Hz (3 seconds). The PIR sensor has a sampling rate of 1 Hz (1 second).
 
