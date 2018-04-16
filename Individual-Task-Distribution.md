@@ -1,4 +1,4 @@
-## Contributes and Progress
+## Contributions and Progress
 - [X] Sensor & Pump selection (Cao Jinyu & Revanth Kailashnath)  
 - [X] LICENSE (Revanth Kailashnath)  
 - [x] Code of Temperature & Humidity sensor (Hao Ding)  
