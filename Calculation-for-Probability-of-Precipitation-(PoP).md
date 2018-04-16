@@ -6,4 +6,4 @@ References:
 
 Equation to calculate PoP:
 
-RH=9.5*(exp(−17.27*TC/(TC+238.3)))*(10.5∘C−TC)%.
+RH=9.5*(exp(−17.27*TC/(TC+238.3)))*(10.5−TC)%.
