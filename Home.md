@@ -20,8 +20,11 @@ We used the MySQL in our Raspberry Pi. Please follow the link to install some re
 
 ## Release on various electronic blogs and media
 [hackster.io](https://www.hackster.io/)
+
 [reddit/r/diy](https://www.reddit.com/r/raspberry_pi/comments/8coow3/antiicing_system_using_raspberry_pi/)
+
 [instructables](https://www.instructables.com/id/Anti-Icing-System/)
+
 [Maker Pro](https://maker.pro/projects/raspberry-pi/anti-icing-system)
 
 
