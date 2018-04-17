@@ -31,6 +31,14 @@ _Manufacturer: Decdeal._
 _Pump capacity: 280l/hour._
 _Rating: 5W, 12V._
 
+##Connections:
+
+We use WiringPi numbering in our code, hence:
+_power GPIO: 4_
+_motor GPIO: 3_
+_PIR sensor GPIO: 0_
+_DHT22 sensor GPIO: 7_
+
 ## Working:
 The AM2302 sensor detects the ambient Temperature and Relative Humidity. These variables are then used with the equation illustrated below:
 
