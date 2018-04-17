@@ -19,6 +19,7 @@ Our schematics were shown and here you can also see the top/bottom layers meant 
 We used the MySQL in our Raspberry Pi. Please follow the link to install some relative apps.
 
 ## Release on various electronic blogs and media
+
 [hackster.io](https://www.hackster.io/)
 
 [reddit/r/diy](https://www.reddit.com/r/raspberry_pi/comments/8coow3/antiicing_system_using_raspberry_pi/)
