@@ -35,8 +35,11 @@ _Rating: 5W, 12V._
 
 We use WiringPi numbering in our code, hence:
 _power GPIO: 4._
+
 _motor GPIO: 3._
+
 _PIR sensor GPIO: 0._
+
 _DHT22 sensor GPIO: 7._
 
 ## Working:
