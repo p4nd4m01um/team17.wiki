@@ -34,6 +34,7 @@ _Rating: 5W, 12V._
 ## Connections:
 
 We use WiringPi numbering in our code, hence:
+
 _power GPIO: 4._
 
 _motor GPIO: 3._
