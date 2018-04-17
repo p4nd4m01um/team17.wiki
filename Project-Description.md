@@ -34,10 +34,10 @@ _Rating: 5W, 12V._
 ## Connections:
 
 We use WiringPi numbering in our code, hence:
-_power GPIO: 4_
-_motor GPIO: 3_
-_PIR sensor GPIO: 0_
-_DHT22 sensor GPIO: 7_
+_power GPIO: 4._
+_motor GPIO: 3._
+_PIR sensor GPIO: 0._
+_DHT22 sensor GPIO: 7._
 
 ## Working:
 The AM2302 sensor detects the ambient Temperature and Relative Humidity. These variables are then used with the equation illustrated below:
