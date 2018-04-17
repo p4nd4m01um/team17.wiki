@@ -31,7 +31,7 @@ _Manufacturer: Decdeal._
 _Pump capacity: 280l/hour._
 _Rating: 5W, 12V._
 
-##Connections:
+## Connections:
 
 We use WiringPi numbering in our code, hence:
 _power GPIO: 4_
