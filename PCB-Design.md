@@ -36,6 +36,7 @@ D2 LED is for observation. It will show if the circuit is working.
 </p>  
   
 ### The real view:  
+<p align="center">
 <img src="https://github.com/p4nd4m01um/team17/blob/master/ScreenShot/PCB%20for%20sensors.jpg" width="400px" height="300px" />
 </p>  
   
@@ -79,6 +80,7 @@ D2 LED is to check if the circuit works properly.
 </p> 
   
 ### The real view:    
+<p align="center">
 <img src="https://github.com/p4nd4m01um/team17/blob/master/ScreenShot/PCB%20for%20Motor.jpg" width="300px" height="400px" />
 </p>
 
