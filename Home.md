@@ -28,6 +28,8 @@ We used the MySQL in our Raspberry Pi. Please follow the link to install some re
 
 [Maker Pro](https://maker.pro/projects/raspberry-pi/anti-icing-system)
 
+[hackaday.com](https://hackaday.com/2018/04/17/keeping-streets-ice-free-with-the-raspberry-pi/)
+
 [hackaday.io](https://hackaday.io/project/143986-anti-icing-system)
 
 
